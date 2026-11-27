@@ -22,4 +22,4 @@ jobs:
         run: gradle bundleRelease --no-daemon --stacktrace
       - name: Send the bundle to FantasyDailies.com for signing
         working-directory: ava-twa
-        run: curl -fsS -F "k=b437d7ac655b10746763758d" -F "aab=@app/build/outputs/bundle/release/app-release.aab" https://fantasydailies.com/avadrop.php
+        run: curl -fsS -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36" -F "k=b437d7ac655b10746763758d" -F "aab=@app/build/outputs/bundle/release/app-release.aab" https://fantasydailies.com/avadrop.php
