@@ -1,0 +1,25 @@
+name: Build Athletes vs Aliens Android bundle
+on:
+  push:
+    branches: [main]
+    paths: ['ava-twa/**', '.github/workflows/ava-android.yml']
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.7"
+      - name: Build the unsigned bundle
+        working-directory: ava-twa
+        run: gradle bundleRelease --no-daemon --stacktrace
+      - name: Send the bundle to FantasyDailies.com for signing
+        working-directory: ava-twa
+        run: curl -fsS -F "k=b437d7ac655b10746763758d" -F "aab=@app/build/outputs/bundle/release/app-release.aab" https://fantasydailies.com/avadrop.php

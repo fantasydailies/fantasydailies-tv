@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="appName">Athletes vs Aliens</string>
+    <string name="launcherName">Athletes vs Aliens</string>
+    <string name="launchUrl">https://fantasydailies.com/aliens/</string>
+    <string name="assetStatements" translatable="false">[{ \"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": { \"namespace\": \"web\", \"site\": \"https://fantasydailies.com\" } }]</string>
+</resources>
