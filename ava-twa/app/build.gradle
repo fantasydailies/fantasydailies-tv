@@ -1,12 +1,12 @@
 plugins { id 'com.android.application' }
 android {
     namespace 'com.fantasydailies.aliens'
-    compileSdk 35
+    compileSdk 36
     defaultConfig {
         applicationId "com.fantasydailies.aliens"
         minSdk 24
-        targetSdk 35
-        versionCode 21
+        targetSdk 36
+        versionCode 22
         versionName "1.3.0"
     }
     buildTypes { release { minifyEnabled false } }

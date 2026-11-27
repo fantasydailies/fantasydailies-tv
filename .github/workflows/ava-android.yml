@@ -23,7 +23,7 @@ jobs:
           echo "sdk.dir=$ANDROID_HOME" > ava-twa/local.properties
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: "8.7"
+          gradle-version: "8.11.1"
       - name: Build the unsigned bundle
         working-directory: ava-twa
         run: |
