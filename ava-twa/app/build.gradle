@@ -4,9 +4,9 @@ android {
     compileSdk 35
     defaultConfig {
         applicationId "com.fantasydailies.aliens"
-        minSdk 21
+        minSdk 24
         targetSdk 35
-        versionCode 20
+        versionCode 21
         versionName "1.3.0"
     }
     buildTypes { release { minifyEnabled false } }
